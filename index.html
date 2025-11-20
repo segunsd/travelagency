@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Agency Homepage</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <section class="navigation">
+      <div class="logo">
+        <h3>Wanderlust Escapes</h3>
+      </div>
+      <div class="nav-menu">
+        <a href="#">Destinations</a>
+        <a href="#">Tours</a>
+        <a href="#">About us</a>
+        <a href="#">Contact us</a>
+      </div>
+      <div class="buttons-container">
+        <div class="login-button">
+          <button>Log in</button>
+        </div>
+        <div class="sign-up-button">
+          <button>Sign up</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="central-stuff">
+        <div class="header">
+          <h1>Discover your next adventure</h1>
+        </div>
+
+        <div class="text-and-search">
+          <div class="text-container">
+            <p>
+              Explore the world's most beautiful destinations with Wanderlust
+              Escapes. Find the perfect getaway today.
+            </p>
+          </div>
+
+          <!-- Search Section -->
+          <div class="search-container">
+            <div class="icon-box" aria-hidden="true">
+              <span class="material-symbols-outlined">travel_explore</span>
+            </div>
+
+            <div class="search-input-container">
+              <form
+                class="search-form"
+                action="/search"
+                method="get"
+                role="search"
+              >
+                <label class="field">
+                  <span class="field-label">Where to</span>
+                  <input
+                    type="text"
+                    name="destination"
+                    placeholder="City, landmark, or country"
+                    required
+                  />
+                </label>
+
+                <label class="field">
+                  <span class="field-label">From</span>
+                  <input type="date" name="from" />
+                </label>
+
+                <label class="field">
+                  <span class="field-label">To</span>
+                  <input type="date" name="to" />
+                </label>
+
+                <label class="field">
+                  <span class="field-label">Guests</span>
+                  <input
+                    type="number"
+                    name="guests"
+                    min="1"
+                    step="1"
+                    value="2"
+                  />
+                </label>
+
+                <button type="submit" class="btn-primary">
+                  <span class="material-symbols-outlined">search</span>
+                  Search
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular destinations -->
+    <section class="popular">
+      <div class="popular-title-box">
+        <h2>Popular Destinations</h2>
+        <p>Discover places we think you'll love</p>
+      </div>
+
+      <div class="city-cards">
+        <div class="card-container">
+          <div class="city-image">
+            <img src="./images/paris.png" alt="Paris skyline" />
+          </div>
+          <div class="city-texts">
+            <h5>Paris</h5>
+            <p>The city of lights, romance and iconic landmarks</p>
+            <div class="learn-more-box">
+              <a href="#">Learn more</a>
+              <span class="material-symbols-outlined">arrow_right_alt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="city-image">
+            <img src="./images/tokyo.png" alt="Tokyo skyline" />
+          </div>
+          <div class="city-texts">
+            <h5>Tokyo</h5>
+            <p>A vibrant metropolis blending tradition and modernity.</p>
+            <div class="learn-more-box">
+              <a href="#">Learn more</a>
+              <span class="material-symbols-outlined">arrow_right_alt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="city-image">
+            <img src="./images/bali.png" alt="Bali waters" />
+          </div>
+          <div class="city-texts">
+            <h5>Bali</h5>
+            <p>
+              An Indonesian paradise with stunning beaches and lush landscapes.
+            </p>
+            <div class="learn-more-box">
+              <a href="#">Learn more</a>
+              <span class="material-symbols-outlined">arrow_right_alt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="city-image">
+            <img src="./images/newyork.png" alt="New York skyline" />
+          </div>
+          <div class="city-texts">
+            <h5>New York City</h5>
+            <p>
+              The city that never sleeps, a hub of culture and entertainment.
+            </p>
+            <div class="learn-more-box">
+              <a href="#">Learn more</a>
+              <span class="material-symbols-outlined">arrow_right_alt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="city-image">
+            <img src="./images/rome.png" alt="The Colosseum at Rome" />
+          </div>
+          <div class="city-texts">
+            <h5>Rome</h5>
+            <p>Home to ancient ruins, art, and delicious cuisine.</p>
+            <div class="learn-more-box">
+              <a href="#">Learn more</a>
+              <span class="material-symbols-outlined">arrow_right_alt</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-container">
+          <div class="city-image">
+            <img src="./images/sydney.png" alt="The Opera House at Sydney" />
+          </div>
+          <div class="city-texts">
+            <h5>Sydney</h5>
+            <p>
+              Australia's largest city, known for its Opera House and beaches.
+            </p>
+            <div class="learn-more-box">
+              <a href="#">Learn more</a>
+              <span class="material-symbols-outlined">arrow_right_alt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="popular-button">
+        <button>View all destinations</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <section class="footer">
+      <div class="links-and-share">
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of service</a>
+          <a href="#">Contact us</a>
+        </div>
+        <div class="share-icons"></div>
+      </div>
+      <div class="rights-reserved">
+        <p>(c) 2024 Wanderlust Escapes. All rights reserved.</p>
+      </div>
+    </section>
+  </body>
+</html>
